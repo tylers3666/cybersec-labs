@@ -1,7 +1,7 @@
 # Path Name
 
-**Platform:**
-**Dates:**
+**Platform:**  
+**Dates:**  
 
 ## Overview
 Short overview/path description

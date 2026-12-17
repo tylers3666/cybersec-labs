@@ -1,8 +1,8 @@
 # Lab Name
 
-**Platform:** TryHackMe / HackTheBox / Other  
-**Category:** Web / Network / PrivEsc / Crypto  
-**Difficulty:** Easy / Medium / Hard  
+**Platform:** TryHackMe / HackTheBox / DAMSEC / Other  
+**Category:** Web / Network / PrivEsc / Crypto / pwn / Misc  
+**Difficulty:** Easy / Medium / Hard, or points (number of flags)  
 **Date Completed:** YYYY-MM-DD  
 
 ---

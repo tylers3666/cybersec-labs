@@ -1,6 +1,6 @@
 # Pre Security
 
-**Platform:** TryHackMe
+**Platform:** TryHackMe  
 **Dates:** August 2025
 
 ## Overview
