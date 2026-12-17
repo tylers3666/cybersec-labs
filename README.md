@@ -2,21 +2,34 @@
 This repository documents my journey in cybersecurity, including lab/challenge writeups, course progress, and notes.
 
 ## How this repo is organized
-- `templates/` - Templates used to write reports.
-- `writeups/` - Writeups for THM challenge rooms, HTB boxes, etc.
-- `learning/` - Learning paths, courses, and certificates.
+- `templates/` - Templates used to write reports and learning path notes.
+- `writeups/` - Writeups for CTF challenges and lab rooms, grouped by platform.
+  - `damsec/` - OSUSEC CTF League challenges (web, pwn, misc)
+  - `hacker101/` - Hacker101 CTF
+  - `tryhackme/` - TryHackMe rooms
+- `learning/` - Learning paths, courses, and certifications.
 
 ## Notes
-- I redact real IPs/credentials and remove exploit payloads before publishing.
-- For reproducibility I include sanitized steps and high-level methodology only.
+- I redact real IPs/credentials and don't publish flags.
+- Writeups walk through my methodology and the commands and tools I used, so the steps can be followed and learned from.
 
-## Current Progress
-- Completed TryHackMe Jr Penetration Tester
-- OSUSEC CTF League 1x/week
-- Additional online challenge 1x/week
+## Highlights
+- CompTIA Security+
+- Completed TryHackMe Pre Security, Cyber Security 101, and Jr Penetration Tester paths
+- Weekly OSUSEC CTF League challenges (fall 2025)
 
-## Quick Links
-- [CTF League Scoreboard](https://scoreboard.ctf-league.osusec.org/)
-- [Lookup writeup](https://github.com/tylers3666/cybersec-labs/blob/main/writeups/tryhackme/lookup/writeup.md)
-- [Takeover Writeup](https://github.com/tylers3666/cybersec-labs/blob/main/writeups/tryhackme/takeover/writeup.md)
-- [w1seguy Writeup](https://github.com/tylers3666/cybersec-labs/blob/main/writeups/tryhackme/w1seguy/writeup.md)
+## Writeups
+| Challenge | Platform | Category |
+|---|---|---|
+| [ret2win](writeups/damsec/ret2win/writeup.md) | DAMSEC | pwn |
+| [friendly-work](writeups/damsec/friendly-work/writeup.md) | DAMSEC | pwn |
+| [tk-elevator](writeups/damsec/tk-elevator/writeup.md) | DAMSEC | Misc |
+| [cheap-sites](writeups/damsec/cheap-sites/writeup.md) | DAMSEC | Web |
+| [hash-browns](writeups/damsec/hash-browns/writeup.md) | DAMSEC | Web |
+| [Micro-CMS v1](writeups/hacker101/micro-cms-v1/writeup.md) | Hacker101 | Web |
+| [Lookup](writeups/tryhackme/lookup/writeup.md) | TryHackMe | Web & PrivEsc |
+| [Takeover](writeups/tryhackme/takeover/writeup.md) | TryHackMe | Web |
+| [W1seGuy](writeups/tryhackme/w1seguy/writeup.md) | TryHackMe | Crypto |
+
+## Links
+- [OSUSEC CTF League Scoreboard](https://scoreboard.ctf-league.osusec.org/)

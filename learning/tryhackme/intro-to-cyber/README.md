@@ -1,6 +1,6 @@
 # Cyber Security 101 Path
 
-**Platform:** TryHackMe
+**Platform:** TryHackMe  
 **Dates:** August 2025
 
 ## Overview
